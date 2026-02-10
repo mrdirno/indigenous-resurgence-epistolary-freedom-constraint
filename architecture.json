@@ -1,0 +1,160 @@
+{
+  "book_id": "indigenous-resurgence-epistolary-freedom-constraint",
+  "title": "The River Calls Us Kee-ots",
+  "tagline": "Two silent teens discover their voices are not lost, but waiting in the language of the land.",
+  "target_words": 70000,
+  "actual_words": 65548,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Reclamation of Indigenous Language & Identity",
+    "Epistolary Communication as Liberation",
+    "The Constraint of State Systems vs. the Freedom of Land",
+    "Found Family Through Shared Silence and Vision"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The River's Name",
+      "words": 2730
+    },
+    {
+      "ch": 2,
+      "title": "The Owl's Gaze",
+      "words": 0
+    },
+    {
+      "ch": 3,
+      "title": "The First Letter",
+      "words": 0
+    },
+    {
+      "ch": 4,
+      "title": "The Birch-Bark Face",
+      "words": 0
+    },
+    {
+      "ch": 5,
+      "title": "Whispers in the Walls",
+      "words": 0
+    },
+    {
+      "ch": 6,
+      "title": "Dr. Alvarez's Dictionary",
+      "words": 0
+    },
+    {
+      "ch": 7,
+      "title": "The Fire Exit",
+      "words": 0
+    },
+    {
+      "ch": 8,
+      "title": "Into the Green Smear",
+      "words": 0
+    },
+    {
+      "ch": 9,
+      "title": "The Listening Ones",
+      "words": 0
+    },
+    {
+      "ch": 10,
+      "title": "Notebooks and River Stones",
+      "words": 0
+    },
+    {
+      "ch": 11,
+      "title": "The Vanishing",
+      "words": 0
+    },
+    {
+      "ch": 12,
+      "title": "Haven's Tin Taste",
+      "words": 0
+    },
+    {
+      "ch": 13,
+      "title": "What the Salmon Remember",
+      "words": 0
+    },
+    {
+      "ch": 14,
+      "title": "Frank's Paper Trail",
+      "words": 0
+    },
+    {
+      "ch": 15,
+      "title": "Maya's Alphabet",
+      "words": 0
+    },
+    {
+      "ch": 16,
+      "title": "The Council of Watchers",
+      "words": 0
+    },
+    {
+      "ch": 17,
+      "title": "Bone-Deep Messages",
+      "words": 0
+    },
+    {
+      "ch": 18,
+      "title": "Breaking the Selective Silence",
+      "words": 0
+    },
+    {
+      "ch": 19,
+      "title": "The Language of No Lies",
+      "words": 0
+    },
+    {
+      "ch": 20,
+      "title": "Upright in the Trees",
+      "words": 0
+    },
+    {
+      "ch": 21,
+      "title": "The Current's Pull",
+      "words": 0
+    },
+    {
+      "ch": 22,
+      "title": "Not a Refuge, a Conversation",
+      "words": 0
+    },
+    {
+      "ch": 23,
+      "title": "Leaping Upstream",
+      "words": 0
+    },
+    {
+      "ch": 24,
+      "title": "We Answer",
+      "words": 0
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a letter from Kieran to the river, using only metaphors drawn from the systems of the group home (e.g., 'Your current is not like the buzz of fluorescent lights...').",
+      "Compose a case note from Dr. Alvarez's perspective after the 'chat' in Chapter 1, diagnosing Kieran's connection to the river through clinical language that completely misses the point.",
+      "Create an entry from Maya's notebook that is not a drawing, but a map of the 'Haven' using symbols only she and Kieran would understand (owl, fish, cedar, etc.).",
+      "Write the conversation between the 'upright shape' (the birch-bark faced watcher) and the river, discussing the two children who can hear them."
+    ],
+    "technical": [
+      "Build a web-based 'Echo-Lexicon' that allows users to input clinical or bureaucratic language (e.g., 'selective mutism', 'non-compliant') and translates it into poetic, land-based definitions drawn from the novel's themes.",
+      "Design a procedural generation tool for creating 'River Speech'—algorithmically combining environmental data (snowmelt, salmon runs, rainfall) into poetic, prophetic statements like those the river speaks to Kieran."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Leslie Marmon Silko",
+      "Franz Kafka",
+      "Octavia E. Butler",
+      "Robin Wall Kimmerer"
+    ]
+  },
+  "cover_prompt": "Two Indigenous teenagers, a boy and a girl, stand back-to-back in a river at dusk, their hands submerged and glowing as they trace ancient petroglyphs that illuminate the water's surface with soft, ethereal light, while discarded, official-looking documents float away downstream like leaves. The scene is set on the bank of a wild, northern river where the water reflects a twilight sky, with dense, whispering pines and birch trees framing the scene, and the faint, ghostly impressions of ancestors watching from the mist between the trees. In the atmospheric style of Kent Monkman's narrative drama and the luminous environmental detail of Emily Carr's forestscapes, blended with the textured, emotive quality of a historical oil painting. Book cover framing, centered and powerful composition looking up slightly at the teens from the water level, creating a sense of reverence and scale. Cinematic, dramatic lighting with a cool, mystical blue and deep violet twilight dominating, contrasted with the warm, bioluminescent gold and amber light emanating from the petroglyphs and the teens' hands, casting long, symbolic shadows. masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
